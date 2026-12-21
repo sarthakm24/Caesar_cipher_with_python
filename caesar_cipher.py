@@ -17,6 +17,7 @@ def caesar(original_text, shift_amount, encode_or_decode):
 
         if letter not in characters:
             output_text += letter
+            continue
         shifted_position = characters.index(letter) + shift_amount
         shifted_position %= len(characters)
         output_text += characters[shifted_position]
